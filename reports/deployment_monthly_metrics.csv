@@ -1,0 +1,7 @@
+month,n,target_rho,observed_rho,color_marginal_js_divergence,accuracy,performance_status,correlation_drift_status,unlabeled_drift_status,drift_status,overall_status,action
+1,1667,0.9,0.8998200359928015,0.0007319213917377169,0.9898020395920816,OK,OK,OK,OK,OK,no_action
+2,1667,0.8,0.8002399520095981,0.0006463949346633922,0.994001199760048,OK,WARNING,OK,WARNING,WARNING,investigate_distribution_or_color_label_drift
+3,1667,0.6,0.5998800239952009,0.0013314611615994458,0.9880023995200959,OK,WARNING,OK,WARNING,WARNING,investigate_distribution_or_color_label_drift
+4,1667,0.4,0.40011997600479904,0.0008573444659040254,0.9916016796640672,OK,CRITICAL,OK,CRITICAL,CRITICAL,urgent_label_dependent_drift_review_and_prepare_retraining
+5,1666,0.2,0.1998799519807923,0.0018844211758386948,0.9897959183673469,OK,CRITICAL,OK,CRITICAL,CRITICAL,urgent_label_dependent_drift_review_and_prepare_retraining
+6,1666,0.1,0.10024009603841537,0.0015865724792988654,0.9897959183673469,OK,CRITICAL,OK,CRITICAL,CRITICAL,urgent_label_dependent_drift_review_and_prepare_retraining
