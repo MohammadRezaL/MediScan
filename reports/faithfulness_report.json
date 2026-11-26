@@ -1,0 +1,24 @@
+{
+  "mean": 0.6271314325947712,
+  "std": 0.26128362362607854,
+  "median": 0.6833480534272448,
+  "mean_valid_images_only": 0.6271314325947712,
+  "valid_fraction": 1.0,
+  "ci95_low": 0.5812105065203357,
+  "ci95_high": 0.6726531383024867,
+  "n_images_requested": 128,
+  "n_images_valid": 128,
+  "n_images_neutral_zero": 0,
+  "invalid_reasons": {
+    "undefined_correlation": 0
+  },
+  "null_permutation_mean": -0.0338804297258361,
+  "method": "integrated_gradients",
+  "patch_size": 7,
+  "patches_per_image": 16,
+  "deletion_baseline": "5x5 average-pooled (blurred) image",
+  "deletion_effect": "reduction in target-vs-best-other logit margin",
+  "configuration_selected_on": "Validation-ID only",
+  "test_used_for_configuration_selection": false,
+  "undefined_correlation_policy": "retained as zero evidence in the primary all-image mean; valid-only mean reported separately"
+}
