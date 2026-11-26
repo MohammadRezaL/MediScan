@@ -1,0 +1,13 @@
+Metric,Result,Threshold,Status
+ID Accuracy (3-seed mean),0.9955555555555554,>= 0.95,PASS
+OOD-1 Accuracy (3-seed mean),0.9895555555555555,>= 0.85,PASS
+OOD-2 Accuracy (3-seed mean),0.9867499999999999,>= 0.70,PASS
+ID-OOD-1 gap (percentage points),0.5999999999999894,<= 10.0 percentage points,PASS
+ID-OOD-2 gap (percentage points),0.8805555555555511,<= 10.0 percentage points,PASS
+"Digit-standardized Fairness Gap (official Test OOD-1, N=3,000)",0.03231981877143164,<= 0.05,PASS
+Fairness Gap 95% CI upper bound (official Test OOD-1),0.056047166815574936,Informational; no separate assignment threshold,INFO
+"ECE (ID, calibrated representative checkpoint)",0.0023216040829817457,<= 0.05,PASS
+Gaussian Noise Accuracy (representative checkpoint),0.9853333333333333,>= 0.80,PASS
+Faithfulness (all-image mean per-image Spearman),0.6271314325947712,>= 0.60,PASS
+Faithfulness valid-image coverage,1.0,>= 0.80,PASS
+Relative OOD improvement vs A (%),23.549126523807857,>= 15.0%,PASS
