@@ -1,0 +1,242 @@
+{
+  "selected_B_method": "data_aug",
+  "representative_B_seed": 44,
+  "three_seed_test_metrics": [
+    {
+      "method": "baseline",
+      "environment": "ID",
+      "mean": 0.9971111111111112,
+      "std": 0.0005091750772173049
+    },
+    {
+      "method": "baseline",
+      "environment": "OOD1",
+      "mean": 0.8297777777777778,
+      "std": 0.0031505437508350443
+    },
+    {
+      "method": "baseline",
+      "environment": "OOD2",
+      "mean": 0.7698333333333333,
+      "std": 0.006501602366596502
+    },
+    {
+      "method": "data_aug",
+      "environment": "ID",
+      "mean": 0.9955555555555554,
+      "std": 0.0019531550923607764
+    },
+    {
+      "method": "data_aug",
+      "environment": "OOD1",
+      "mean": 0.9895555555555555,
+      "std": 0.002834966849371891
+    },
+    {
+      "method": "data_aug",
+      "environment": "OOD2",
+      "mean": 0.9867499999999999,
+      "std": 0.0013228756555322806
+    },
+    {
+      "method": "group_dro",
+      "environment": "ID",
+      "mean": 0.9938888888888888,
+      "std": 0.0027755546659548424
+    },
+    {
+      "method": "group_dro",
+      "environment": "OOD1",
+      "mean": 0.9303333333333333,
+      "std": 0.002728450923957451
+    },
+    {
+      "method": "group_dro",
+      "environment": "OOD2",
+      "mean": 0.9115833333333333,
+      "std": 0.004679298380455501
+    }
+  ],
+  "primary_comparison": [
+    {
+      "Environment": "ID",
+      "Model A mean": 0.9971111111111112,
+      "Model A std": 0.0005091750772173049,
+      "Model B mean": 0.9955555555555554,
+      "Model B std": 0.0019531550923607764,
+      "B - A (pp)": -0.15555555555557543
+    },
+    {
+      "Environment": "OOD1",
+      "Model A mean": 0.8297777777777778,
+      "Model A std": 0.0031505437508350443,
+      "Model B mean": 0.9895555555555555,
+      "Model B std": 0.002834966849371891,
+      "B - A (pp)": 15.977777777777769
+    },
+    {
+      "Environment": "OOD2",
+      "Model A mean": 0.7698333333333333,
+      "Model A std": 0.006501602366596502,
+      "Model B mean": 0.9867499999999999,
+      "Model B std": 0.0013228756555322806,
+      "B - A (pp)": 21.691666666666663
+    }
+  ],
+  "ood_improvement_relative_percent": 23.549126523807857,
+  "ood_improvement_percentage_points": 18.83472222222221,
+  "validation_metrics": {
+    "ID Accuracy (3-seed mean)": 0.9955555555555554,
+    "OOD-1 Accuracy (3-seed mean)": 0.9895555555555555,
+    "OOD-2 Accuracy (3-seed mean)": 0.9867499999999999,
+    "ID-OOD-1 gap (percentage points)": 0.5999999999999894,
+    "ID-OOD-2 gap (percentage points)": 0.8805555555555511,
+    "Digit-standardized Fairness Gap (official Test OOD-1, N=3,000)": 0.03231981877143164,
+    "Fairness Gap 95% CI upper bound (official Test OOD-1)": 0.056047166815574936,
+    "ECE (ID, calibrated representative checkpoint)": 0.0023216040829817457,
+    "Gaussian Noise Accuracy (representative checkpoint)": 0.9853333333333333,
+    "Faithfulness (all-image mean per-image Spearman)": 0.6271314325947712,
+    "Faithfulness valid-image coverage": 1.0,
+    "Relative OOD improvement vs A (%)": 23.549126523807857
+  },
+  "fairness_summary": {
+    "validation_ood1_gap": 0.011035258408483517,
+    "official_test_ood1_n3000_gap": 0.03231981877143164,
+    "official_test_ood1_n3000_ci95": [
+      0.023766931992738494,
+      0.056047166815574936
+    ],
+    "official_test_ood1_min_cell_support": 16,
+    "supplementary_expanded_test_n10000_gap": 0.007538817248798901,
+    "supplementary_expanded_test_n10000_ci95": [
+      0.007308500901688169,
+      0.020097677461126055
+    ],
+    "supplementary_expanded_test_min_cell_support": 62,
+    "worst_color_accuracy_official": 0.9676801812285684,
+    "worst_color_id_official": 7,
+    "model_selection_used_fairness_test_audit": false
+  },
+  "faithfulness_report": {
+    "mean": 0.6271314325947712,
+    "std": 0.26128362362607854,
+    "median": 0.6833480534272448,
+    "mean_valid_images_only": 0.6271314325947712,
+    "valid_fraction": 1.0,
+    "ci95_low": 0.5812105065203357,
+    "ci95_high": 0.6726531383024867,
+    "n_images_requested": 128,
+    "n_images_valid": 128,
+    "n_images_neutral_zero": 0,
+    "invalid_reasons": {
+      "undefined_correlation": 0
+    },
+    "null_permutation_mean": -0.0338804297258361,
+    "method": "integrated_gradients",
+    "patch_size": 7,
+    "patches_per_image": 16,
+    "deletion_baseline": "5x5 average-pooled (blurred) image",
+    "deletion_effect": "reduction in target-vs-best-other logit margin",
+    "configuration_selected_on": "Validation-ID only",
+    "test_used_for_configuration_selection": false,
+    "undefined_correlation_policy": "retained as zero evidence in the primary all-image mean; valid-only mean reported separately"
+  },
+  "validation_decision": "APPROVED",
+  "deployment_results": [
+    {
+      "month": 1,
+      "n": 1667,
+      "target_rho": 0.9,
+      "observed_rho": 0.8998200359928015,
+      "color_marginal_js_divergence": 0.0007319213917377169,
+      "accuracy": 0.9898020395920816,
+      "performance_status": "OK",
+      "correlation_drift_status": "OK",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "OK",
+      "overall_status": "OK",
+      "action": "no_action"
+    },
+    {
+      "month": 2,
+      "n": 1667,
+      "target_rho": 0.8,
+      "observed_rho": 0.8002399520095981,
+      "color_marginal_js_divergence": 0.0006463949346633922,
+      "accuracy": 0.994001199760048,
+      "performance_status": "OK",
+      "correlation_drift_status": "WARNING",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "WARNING",
+      "overall_status": "WARNING",
+      "action": "investigate_distribution_or_color_label_drift"
+    },
+    {
+      "month": 3,
+      "n": 1667,
+      "target_rho": 0.6,
+      "observed_rho": 0.5998800239952009,
+      "color_marginal_js_divergence": 0.0013314611615994458,
+      "accuracy": 0.9880023995200959,
+      "performance_status": "OK",
+      "correlation_drift_status": "WARNING",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "WARNING",
+      "overall_status": "WARNING",
+      "action": "investigate_distribution_or_color_label_drift"
+    },
+    {
+      "month": 4,
+      "n": 1667,
+      "target_rho": 0.4,
+      "observed_rho": 0.40011997600479904,
+      "color_marginal_js_divergence": 0.0008573444659040254,
+      "accuracy": 0.9916016796640672,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    },
+    {
+      "month": 5,
+      "n": 1666,
+      "target_rho": 0.2,
+      "observed_rho": 0.1998799519807923,
+      "color_marginal_js_divergence": 0.0018844211758386948,
+      "accuracy": 0.9897959183673469,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    },
+    {
+      "month": 6,
+      "n": 1666,
+      "target_rho": 0.1,
+      "observed_rho": 0.10024009603841537,
+      "color_marginal_js_divergence": 0.0015865724792988654,
+      "accuracy": 0.9897959183673469,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    }
+  ],
+  "dvc_status": "DVC initialized successfully; v1.0, v1.1, and v1.2 tracked locally. No remote storage is configured.",
+  "validator": "Mahsa",
+  "validation_date": "2026-11-20",
+  "validation_decision_basis": "All official project gates pass. The fairness point estimate (0.03232) is below 0.05; the 95% CI upper bound (0.05605) is retained as informational uncertainty because the assignment defines no separate CI-upper-bound gate.",
+  "informational_metrics": {
+    "Fairness Gap 95% CI upper bound (official Test OOD-1)": 0.056047166815574936,
+    "Faithfulness 95% CI": [
+      0.5812105065203357,
+      0.6726531383024867
+    ]
+  }
+}
