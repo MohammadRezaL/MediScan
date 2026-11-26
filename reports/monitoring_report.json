@@ -1,0 +1,193 @@
+{
+  "dataset_size": 10000,
+  "monthly_counts": [
+    1667,
+    1667,
+    1667,
+    1667,
+    1666,
+    1666
+  ],
+  "target_rho_schedule": [
+    0.9,
+    0.8,
+    0.6,
+    0.4,
+    0.2,
+    0.1
+  ],
+  "model": "Model B",
+  "selected_method": "data_aug",
+  "representative_seed": 44,
+  "temperature": 1.5934656858444214,
+  "thresholds": {
+    "accuracy_warning": 0.9,
+    "accuracy_critical": 0.8,
+    "rho_warning": 0.8,
+    "rho_critical": 0.4,
+    "rho_sampling_tolerance": 0.005,
+    "color_js_warning": 0.02,
+    "color_js_critical": 0.05
+  },
+  "monthly_results": [
+    {
+      "month": 1,
+      "n": 1667,
+      "target_rho": 0.9,
+      "observed_rho": 0.8998200359928015,
+      "color_marginal_js_divergence": 0.0007319213917377169,
+      "accuracy": 0.9898020395920816,
+      "performance_status": "OK",
+      "correlation_drift_status": "OK",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "OK",
+      "overall_status": "OK",
+      "action": "no_action"
+    },
+    {
+      "month": 2,
+      "n": 1667,
+      "target_rho": 0.8,
+      "observed_rho": 0.8002399520095981,
+      "color_marginal_js_divergence": 0.0006463949346633922,
+      "accuracy": 0.994001199760048,
+      "performance_status": "OK",
+      "correlation_drift_status": "WARNING",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "WARNING",
+      "overall_status": "WARNING",
+      "action": "investigate_distribution_or_color_label_drift"
+    },
+    {
+      "month": 3,
+      "n": 1667,
+      "target_rho": 0.6,
+      "observed_rho": 0.5998800239952009,
+      "color_marginal_js_divergence": 0.0013314611615994458,
+      "accuracy": 0.9880023995200959,
+      "performance_status": "OK",
+      "correlation_drift_status": "WARNING",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "WARNING",
+      "overall_status": "WARNING",
+      "action": "investigate_distribution_or_color_label_drift"
+    },
+    {
+      "month": 4,
+      "n": 1667,
+      "target_rho": 0.4,
+      "observed_rho": 0.40011997600479904,
+      "color_marginal_js_divergence": 0.0008573444659040254,
+      "accuracy": 0.9916016796640672,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    },
+    {
+      "month": 5,
+      "n": 1666,
+      "target_rho": 0.2,
+      "observed_rho": 0.1998799519807923,
+      "color_marginal_js_divergence": 0.0018844211758386948,
+      "accuracy": 0.9897959183673469,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    },
+    {
+      "month": 6,
+      "n": 1666,
+      "target_rho": 0.1,
+      "observed_rho": 0.10024009603841537,
+      "color_marginal_js_divergence": 0.0015865724792988654,
+      "accuracy": 0.9897959183673469,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    }
+  ],
+  "alerts": [
+    {
+      "month": 2,
+      "accuracy": 0.994001199760048,
+      "observed_rho": 0.8002399520095981,
+      "color_marginal_js_divergence": 0.0006463949346633922,
+      "performance_status": "OK",
+      "correlation_drift_status": "WARNING",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "WARNING",
+      "overall_status": "WARNING",
+      "action": "investigate_distribution_or_color_label_drift"
+    },
+    {
+      "month": 3,
+      "accuracy": 0.9880023995200959,
+      "observed_rho": 0.5998800239952009,
+      "color_marginal_js_divergence": 0.0013314611615994458,
+      "performance_status": "OK",
+      "correlation_drift_status": "WARNING",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "WARNING",
+      "overall_status": "WARNING",
+      "action": "investigate_distribution_or_color_label_drift"
+    },
+    {
+      "month": 4,
+      "accuracy": 0.9916016796640672,
+      "observed_rho": 0.40011997600479904,
+      "color_marginal_js_divergence": 0.0008573444659040254,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    },
+    {
+      "month": 5,
+      "accuracy": 0.9897959183673469,
+      "observed_rho": 0.1998799519807923,
+      "color_marginal_js_divergence": 0.0018844211758386948,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    },
+    {
+      "month": 6,
+      "accuracy": 0.9897959183673469,
+      "observed_rho": 0.10024009603841537,
+      "color_marginal_js_divergence": 0.0015865724792988654,
+      "performance_status": "OK",
+      "correlation_drift_status": "CRITICAL",
+      "unlabeled_drift_status": "OK",
+      "drift_status": "CRITICAL",
+      "overall_status": "CRITICAL",
+      "action": "urgent_label_dependent_drift_review_and_prepare_retraining"
+    }
+  ],
+  "planned_review_or_retraining_months": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "retraining_strategy": {
+    "periodic": "formal review every 3 months",
+    "trigger_based": "investigate warning; urgent review on critical correlation/distribution drift; stop and retrain if accuracy is critical",
+    "online_learning": "not selected due to catastrophic-forgetting risk",
+    "ensemble": "consider champion/challenger validation before replacement"
+  },
+  "label_availability_caveat": "Observed own-color rho requires labels and therefore assumes delayed labels or human audit. Color-marginal JS divergence is unlabeled, but a change in label-color association can occur without a large marginal color shift; the two signals are complementary."
+}
