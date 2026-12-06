@@ -1,0 +1,10 @@
+Method,Seed,Train time (s),Best epoch (checkpoint),Trained from scratch,Checkpoint
+baseline,42,166.9,20,True,baseline_seed_42.pth
+baseline,43,123.8,11,True,baseline_seed_43.pth
+baseline,44,153.4,15,True,baseline_seed_44.pth
+data_aug,42,153.2,19,True,data_aug_seed_42.pth
+data_aug,43,109.1,9,True,data_aug_seed_43.pth
+data_aug,44,137.7,13,True,data_aug_seed_44.pth
+group_dro,42,141.8,7,True,group_dro_seed_42.pth
+group_dro,43,133.3,6,True,group_dro_seed_43.pth
+group_dro,44,83.3,2,True,group_dro_seed_44.pth
